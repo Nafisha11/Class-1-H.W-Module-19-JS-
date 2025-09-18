@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="myFunction()">Click</button>
+    <p id="hour"></p>
+    <p id="greet"></p>
+
+    <script>
+        function myFunction(){
+            let date = new Date()
+            let hour = date.getHours()
+            let minute = date.getMinutes()
+            let greetings = ''
+            if (hour < 10){
+                greeting = "Good Morning"
+            } else if (hour < 20){
+                greetig ="Good Day"
+            } else{
+                greeting = "Good Evening"
+            }
+            document.getElementById('hour').innerHTML = "Current time is: "+hour+" : "+minute;
+            document.getElementById('greet').innerHTML = greeting;
+        }
+    </script>
+</body>
+</html>
